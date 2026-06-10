@@ -1,6 +1,4 @@
-module.exports = {
-  plugins: {
-    tailwindcss: {},
-    autoprefixer: {},
-  },
-}
+User-agent: *
+Allow: /
+
+Sitemap: https://www.urbaneupgrade.com/sitemap.xml

@@ -1,22 +1,22 @@
-{
-  "name": "urbane-upgrade",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
-  },
-  "dependencies": {
-    "next": "14.2.5",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
-    "framer-motion": "11.3.0",
-    "lucide-react": "0.414.0"
-  },
-  "devDependencies": {
-    "autoprefixer": "10.4.19",
-    "postcss": "8.4.40",
-    "tailwindcss": "3.4.9"
-  }
+import Link from 'next/link'
+import Layout from '../components/Layout'
+import SeoHead from '../components/SeoHead'
+
+export default function NotFound() {
+  return (
+    <>
+      <SeoHead title="Page Not Found" />
+      <Layout>
+        <div className="pt-40 pb-32 max-w-7xl mx-auto px-6 lg:px-10 text-center">
+          <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-primary mb-4 block">404</span>
+          <h1 className="font-display text-5xl text-foreground mb-4">Page not found.</h1>
+          <p className="text-muted-foreground mb-8 max-w-md mx-auto">That page doesn't exist. Try browsing our bundles or remodel studio instead.</p>
+          <div className="flex gap-4 justify-center flex-wrap">
+            <Link href="/bundles" className="bg-primary text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-primary/90 transition-colors">Shop Bundles</Link>
+            <Link href="/remodels" className="border border-border px-6 py-3 text-sm font-medium hover:bg-secondary transition-colors">Remodel Studio</Link>
+          </div>
+        </div>
+      </Layout>
+    </>
+  )
 }

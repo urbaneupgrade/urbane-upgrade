@@ -1,8 +1,5 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  images: {
-    domains: ['images.unsplash.com', 'media.base44.com'],
-  },
-}
+import '../styles/globals.css'
 
-module.exports = nextConfig
+export default function App({ Component, pageProps }) {
+  return <Component {...pageProps} />
+}
